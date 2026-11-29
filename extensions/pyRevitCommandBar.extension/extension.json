@@ -1,0 +1,14 @@
+{
+    "builtin": "True",
+    "default_enabled": "True",
+    "type": "extension",
+    "rocket_mode_compatible": "True",
+    "name": "pyRevitCommandBar",
+    "description": "Prototype command line for Revit: type any command, with autocomplete and options",
+    "author": "pyRevitLabs",
+    "author_profile": "https://github.com/pyrevitlabs",
+    "url": "https://github.com/pyrevitlabs/pyRevit.git",
+    "website": "http://pyrevitlabs.github.io/pyRevit/",
+    "image": "",
+    "dependencies": []
+}

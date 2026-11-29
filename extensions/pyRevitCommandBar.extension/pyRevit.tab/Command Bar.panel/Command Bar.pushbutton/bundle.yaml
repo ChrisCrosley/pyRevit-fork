@@ -1,0 +1,8 @@
+title:
+  en_us: Command Bar
+tooltip:
+  en_us: >
+    Show the Command Bar pane and put the cursor in it.
+    Assign this button a keyboard shortcut in Revit to start typing
+    commands from anywhere.
+context: zero-doc

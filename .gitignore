@@ -11,6 +11,7 @@ extensions/*
 !extensions/extensions.json
 !extensions/README.md
 !extensions/pyRevitBundlesCreatorExtension.extension/
+!extensions/pyRevitCommandBar.extension/
 # Generated product binaries (build locally or download from CI artifacts)
 bin/
 
